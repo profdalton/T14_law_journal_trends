@@ -284,6 +284,25 @@
         "Health & Family Law": 14,
         "Legal Theory & Jurisprudence": 95
       }
+    },
+    {
+      "date": "2026-12-07",
+      "counts": {
+        "Constitutional Law": 41,
+        "Administrative & Regulatory Law": 13,
+        "Criminal Law & Procedure": 44,
+        "Civil Procedure & Federal Courts": 33,
+        "Corporate, Securities & Business Law": 23,
+        "Law & Economics / Empirical Legal Studies": 11,
+        "International & Comparative Law": 7,
+        "Intellectual Property & Technology Law": 21,
+        "Environmental & Energy Law": 8,
+        "Tax Law": 10,
+        "Labor & Employment Law": 14,
+        "Race, Law & Society": 17,
+        "Health & Family Law": 14,
+        "Legal Theory & Jurisprudence": 100
+      }
     }
   ]
 }
