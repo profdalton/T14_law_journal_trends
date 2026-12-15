@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:02:07.497930Z",
+  "generated_at": "2026-12-15T00:04:48.396841Z",
   "articles": [
     {
       "title": "Introducing the Atkins Feature",
@@ -3375,6 +3375,36 @@
       "date": "2026-12-07",
       "snippet": "",
       "article_type": "Articles & Essays"
+    },
+    {
+      "title": "A Two-System Theory of Negligence",
+      "authors": "",
+      "journal": "University of Chicago Law Review",
+      "topic": "Legal Theory & Jurisprudence",
+      "url": "https://lawreview.uchicago.edu/index%2ephp/print-archive/two-system-theory-negligence",
+      "date": "2026-12-15",
+      "snippet": "",
+      "article_type": ""
+    },
+    {
+      "title": "Automatic Interim Relief",
+      "authors": "",
+      "journal": "University of Chicago Law Review",
+      "topic": "Civil Procedure & Federal Courts",
+      "url": "https://lawreview.uchicago.edu/print-archive/automatic-interim-relief",
+      "date": "2026-12-15",
+      "snippet": "",
+      "article_type": ""
+    },
+    {
+      "title": "The Hole in the Global Minimum Tax",
+      "authors": "",
+      "journal": "University of Chicago Law Review",
+      "topic": "Tax Law",
+      "url": "https://lawreview.uchicago.edu/index%2Ephp/print-archive/hole-global-minimum-tax",
+      "date": "2026-12-15",
+      "snippet": "",
+      "article_type": ""
     }
   ]
 }
